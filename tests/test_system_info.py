@@ -7,8 +7,6 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
-import pytest
-
 from src.system_info import ALL_KEYS
 from src.system_info import collect_system_info
 from src.system_info import main

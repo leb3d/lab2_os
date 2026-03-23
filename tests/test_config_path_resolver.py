@@ -4,8 +4,6 @@ from __future__ import annotations
 
 import sys
 
-import pytest
-
 from src.config_path_resolver import DEFAULT_CONFIG_PATH
 from src.config_path_resolver import main
 from src.config_path_resolver import resolve_config_path
